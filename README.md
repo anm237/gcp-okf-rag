@@ -10,7 +10,7 @@ A small demo comparing **OKF** (Open Knowledge Format) and **RAG** for a fiction
 
 ```bash
 gcloud auth application-default login
-export GOOGLE_CLOUD_PROJECT=your-gcp-project-id
+export GOOGLE_CLOUD_PROJECT=your-project-id
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1

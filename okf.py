@@ -15,7 +15,7 @@ import yaml
 from google import genai
 from google.genai import types
 
-PROJECT = os.getenv("GOOGLE_CLOUD_PROJECT", "your-gcp-project-id")
+PROJECT = os.getenv("GOOGLE_CLOUD_PROJECT", "your-project-id")
 LOCATION = os.getenv("GOOGLE_CLOUD_LOCATION", "global")
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 BUNDLE = Path(__file__).parent / "okf_bundle"
